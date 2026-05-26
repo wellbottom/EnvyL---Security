@@ -1,1 +1,7 @@
 documents/*
+node_modules/
+dist/
+coverage/
+.vitest/
+data/local-storage/**/*.enc
+data/local-storage/**/*.json
